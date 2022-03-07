@@ -1,3 +1,3 @@
 
 ⭐️ [[HOME]]    
-🤼‍♂️ [[Meeting Notes]]
+🤼‍♂️ [[Meeting Notes]] 
