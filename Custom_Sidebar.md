@@ -1,2 +1,3 @@
 
-:bomb:[[HOME]]
+⭐️[[HOME]]
+ 🤼‍♂️[[Meeting Notes]]
