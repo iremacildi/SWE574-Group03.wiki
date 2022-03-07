@@ -5,7 +5,7 @@
 ### To Do:
 * [ ] Code review meeting on 12 March 
 * [ ] Creating subtasks for requirements
-* [ ] > Creating issues on Github
-* [ ] > Product and Sprint backlog
+* [ ] Creating issues on Github
+* [ ] Product and Sprint backlog
 * [ ] Creating Github commit rules 
 
