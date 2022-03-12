@@ -37,6 +37,11 @@
 
 ### 5. Admin Page
 
+5.1  Admin should be able to view number of active users so that admin can track active user.  
+5.2  Admin should be able to view number of participants for each service so that admin can track number of participants on each services.  
+5.3  Admin should be able to view number of active events so that admin can track active events.  
+5.4  
+
 
 ***
 
