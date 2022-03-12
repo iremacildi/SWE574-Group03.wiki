@@ -12,15 +12,14 @@
 ## 12 March 2022 🚩
 
 Done
-* [ ] Code review meeting on 12 March 
-* [ ] Creating subtasks for requirements
-* [ ] Creating issues on Github
-* [ ] Product and Sprint backlog
+* [X] Code review meeting on 12 March 
+* [X] Creating subtasks for requirements
+* [X] Creating issues on Github
+* [X] Product and Sprint backlog
 
 ### To Do for 19 March:
-* [ ] Code review meeting on 12 March 
-* [ ] Creating subtasks for requirements
-* [ ] Creating issues on Github
+* [ ] Issue allocations 
+* [ ] Researches
 * [ ] Product and Sprint backlog
 * [ ] Creating Github commit rules 
 
