@@ -9,8 +9,8 @@
 
 ### 2. Main Page
 
-2.1  Users should be able to display main page which feds by the user friends activities ( e.g. Created, Updated, Approved for Service & Event) so that they can receive information about activities of users they followed. 
-2.2  Activity stream Order By arrangement, Created/updated Date so that users can see recent activities. 
+2.1  Users should be able to display main page which feds by the user friends activities ( e.g. Created, Updated, Approved for Service & Event) so that they can receive information about activities of users they followed.   
+2.2  Activity stream Order By arrangement, Created/updated Date so that users can see recent activities.  
 2.3  Main page design should have pagination design with the constraint of the each page will have 10 actions and pagination limit will be 10 so that main page view simple and easy to catch. 
 
 
@@ -19,13 +19,17 @@
 
 ### 3. Application Deadline
 
-3.1  
+3.1  Service/Event owners should have a deadline for service and event update so that updating last minute should not be an option.    
+3.2  Service update deadline will be parametric within in the system... 
 
 
 ***
 
 
 ### 4. Notification Feature
+
+4.1  Users that approved attendees for a service can be notified by the system when organizer change anything on the service so that their information about services updated.  
+4.2  Notification icon will increase the total notification number until the user clicks on it and display all the related notification texts so that users can see total number of notifications that come to them.
 
 
 ***
