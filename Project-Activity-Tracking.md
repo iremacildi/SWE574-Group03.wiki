@@ -13,7 +13,7 @@ Activity types (AT): Research(R), Analysis(A), Documentation(D), Implementation(
 | Date | R | A | D | I | T | BF |Activity Content|
 | --- | --- |--- |--- |--- |--- | --- | --- |
 |28.02 | -  | - | - | - | - | - |Repo import, repo configurations|
-|07.03 | -  | - | - | - | - | - ||
+|07.03 | 2  | 4 | - | - | - | - |Requirement Analysis and documentation, Github issues|
 |14.03 | -  | - | - | - | - | - ||
 
 
