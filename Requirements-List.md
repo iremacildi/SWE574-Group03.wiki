@@ -1,13 +1,49 @@
 ### 1. Follow / Unfollow Feature
 
+ 1.1  Users should be able to follow and unfollow each other so that they can track activities of users they want.   
+ 1.2  Users should be able to display the follow / unfollow button on the profile page they visit so that they can follow/unfollow a user.   
+ 1.3  Users should be able to display Followers list on their profiles so that they can track users who follow them. 
+
+***
+
+
 ### 2. Main Page
+
+2.1  Users should be able to display main page which feds by the user friends activities ( e.g. Created, Updated, Approved for Service & Event) so that they can receive information about activities of users they followed. 
+2.2  Activity stream Order By arrangement, Created/updated Date so that users can see recent activities. 
+2.3  Main page design should have pagination design with the constraint of the each page will have 10 actions and pagination limit will be 10 so that main page view simple and easy to catch. 
+
+
+***
+
 
 ### 3. Application Deadline
 
+3.1  
+
+
+***
+
+
 ### 4. Notification Feature
+
+
+***
+
 
 ### 5. Admin Page
 
+
+***
+
+
 ### 6. Search Feature 
 
+
+***
+
+
 ### 7. Recommendation 
+
+
+***
