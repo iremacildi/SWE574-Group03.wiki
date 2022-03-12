@@ -2,5 +2,5 @@
 ## ⭐️ [[HOME]]   
 ## :collision: Requirements  
 [[Requirements]]   
-## 🤼‍♂️ Team Stuff  
+## 🤼‍♂️ Project Management 
 [[Meeting Notes]] 
