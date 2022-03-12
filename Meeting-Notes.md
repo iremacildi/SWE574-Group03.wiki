@@ -15,7 +15,7 @@ Done
 * [X] Code review meeting on 12 March 
 * [X] Creating subtasks for requirements
 * [X] Creating issues on Github
-* [ ] Product and Sprint backlog
+* [ ] Product and Sprint backlog -> Follow next week
 
 ### To Do for 19 March:
 * [ ] Issue allocations 
