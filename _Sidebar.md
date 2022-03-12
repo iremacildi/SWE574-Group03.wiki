@@ -1,5 +1,5 @@
 
-## ⭐️ [[HOME]]   
+## ⭐️ [[Home]]   
 ## :collision: Requirements  
 [[Requirements List]]   
 ## 🤼‍♂️ Project Management 
