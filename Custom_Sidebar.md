@@ -1,4 +1,6 @@
 
 ## ⭐️ [[HOME]]   
-## :collision: [[Requirements]]   
-## 🤼‍♂️ [[Meeting Notes]] 
+## :collision: Requirements  
+[[Requirements]]   
+## 🤼‍♂️ Team Stuff  
+[[Meeting Notes]] 
