@@ -1,7 +1,7 @@
 
 ## ⭐️ [[HOME]]   
 ## :collision: Requirements  
-[[Requirements]]   
+[[Requirements List]]   
 ## 🤼‍♂️ Project Management 
 [[Project Schedule]]  
 [[Project Activity Tracking]]  
