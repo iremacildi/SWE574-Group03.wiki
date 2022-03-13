@@ -41,7 +41,16 @@
 5.2  Admin should be able to view number of participants for each service so that admin can track number of participants on each services.  
 5.3  Admin should be able to view number of active events so that admin can track active events.  
 5.4  Admin should be able to view number of active services so that admin can track active services.  
-5.5  Admin should be able to view number of cancelled services so that  
+5.5  Admin should be able to view number of cancelled services so that admin can track cancelled services.  
+5.6  Admin should be able to view number of cancelled events so that admin can track cancelled events.  
+5.7  Admin should be able to view number of events in specified area so that admin can track events in specified areas.   
+5.8  Admin should be able to view number of services in specified area so that admin can track services in specified areas.  
+5.9  Admin should be able to view the number of applications made to an event so that admin can be aware of the number of attendees on specified event.  
+5.10 Admin should be able to view the number of applications on a single service so that admin can be aware of number of applicants on single service.  
+5.11 Admin should be able to view number of past events so that admin can track past events.   
+5.12 Admin should be able to view number of past services so that admin can track past services.  
+5.13 Admin should be able to display error logs so that admin can interfere error logs.  
+5.14 Admin should be able to see active services, active events, past services, past events, number of attendees, number of applicants on one page seen as dashboard so that admin can see every detail on one page.    
 
 
 ***
