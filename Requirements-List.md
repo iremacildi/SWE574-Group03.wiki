@@ -51,6 +51,7 @@
 5.12 Admin should be able to view number of past services so that admin can track past services.  
 5.13 Admin should be able to display error logs so that admin can interfere error logs.  
 5.14 Admin should be able to see active services, active events, past services, past events, number of attendees, number of applicants on one page seen as dashboard so that admin can see every detail on one page.    
+5.15 Admin should be able to promote less attended services and these services should be visible on the screen of users so that users can access variety of options and least interact services/events can find new attendees.  
 
 
 ***
@@ -58,11 +59,17 @@
 
 ### 6. Search Feature 
 
+6.1  Search feature should be provide multiple search so that users can write several words and find specified service/event. 
+
 
 ***
 
 
 ### 7. Recommendation 
+
+7.1  Recommendations should be placed on the same screen together with promoted events and services so that users can be aware of promoted and recommended services or events. 
+7.2  Success criteria for the recommended events and services should be identified and flag mechanism should be used to record success.
+7.3  There should be two types of recommendation system one of them based on content which is focusing on interest and past events and other one is friends past and recent activities so that users can access variety of options.  
 
 
 ***
