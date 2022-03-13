@@ -73,3 +73,9 @@
 
 
 ***
+
+
+### 8. Legacy Code Edits
+
+8.1  An event or service should not be deleted from the database when it is canceled from the event or service owner so that cancelled events and services can be trackable.  
+8.2  Event and service owner should not be able to update event or service properties after the cancellation.
