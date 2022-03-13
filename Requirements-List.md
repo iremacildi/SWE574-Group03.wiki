@@ -67,8 +67,8 @@
 
 ### 7. Recommendation 
 
-7.1  Recommendations should be placed on the same screen together with promoted events and services so that users can be aware of promoted and recommended services or events. 
-7.2  Success criteria for the recommended events and services should be identified and flag mechanism should be used to record success.
+7.1  Recommendations should be placed on the same screen together with promoted events and services so that users can be aware of promoted and recommended services or events.   
+7.2  Success criteria for the recommended events and services should be identified and flag mechanism should be used to record success.  
 7.3  There should be two types of recommendation system one of them based on content which is focusing on interest and past events and other one is friends past and recent activities so that users can access variety of options.  
 
 
