@@ -37,7 +37,8 @@ Activity types (AT): Research(R), Analysis(A), Documentation(D), Implementation(
 | Date | R | A | D | I | T | BF |Activity Content|
 | --- | --- |--- |--- |--- |--- | --- | --- |
 |28.02 | -  | - | - | - | - | - |Repo import, repo configurations|
-|07.03 | -  | - | - | - | - | - |-|
+|07.03 | -  | 2 | - | - | - | - |Requirement Analysis|
+|14.03 | -  | - |4| - | - | - |Adding Requirements on Wiki|
 
 ## Ugur
 | Date | R | A | D | I | T | BF |Activity Content|
