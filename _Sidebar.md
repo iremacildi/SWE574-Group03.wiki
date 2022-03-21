@@ -9,3 +9,7 @@
 
 ## 🖌 Design
 [[Mockups]]
+[[Use Case Diagram]]  
+[[Class Diagram]]  
+[[Sequence Diagram]]  
+[[Architecture]]  
