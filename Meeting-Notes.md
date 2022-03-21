@@ -23,3 +23,18 @@ Done
 * [ ] Product and Sprint backlog
 * [ ] Creating Github commit rules 
 
+## 21 March 2022 🚩
+
+Done
+* [X] Code review meeting on 12 March 
+* [X] Editing milestone
+* [X] First pull request review
+* [X] Task allocation
+
+### To Do for 27 March:
+* [ ] Ugur: Design docs (diagrams), Mockups
+* [ ] Rengin: Design docs (diagrams), Follow/unfollow
+* [ ] Irem: Activity Stream
+* [ ] Arcan: T9.1 / T9.2 
+* [ ] Anıl: Design docs (diagrams), Follower List
+ 
