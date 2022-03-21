@@ -8,7 +8,7 @@
 [[Meeting Notes]] 
 
 ## 🖌 Design
-[[Mockups]]
+[[Mockups]]  
 [[Use Case Diagram]]  
 [[Class Diagram]]  
 [[Sequence Diagram]]  
