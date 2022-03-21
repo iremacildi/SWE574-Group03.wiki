@@ -6,3 +6,6 @@
 [[Project Schedule]]  
 [[Project Activity Tracking]]  
 [[Meeting Notes]] 
+
+## 🖌 Design
+[[Design Details]]
