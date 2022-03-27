@@ -2,8 +2,8 @@
 
 | Date |Content | Changed by |
 | --- | --- |--- |
-|01.03| Document template is created  | Anil Kilickaplan | 
-|20.02| First writing  | Team 3 Member | 
+|01.03| Document template is created  
+|20.02| First writing  
 
 
 ## Introduction
