@@ -1,6 +1,6 @@
 ## 1.Document Update Log
 
-| Date |Content | Changed by |
+| Date |Content | 
 | --- | --- |--- |
 |01.03| Document template is created  
 |20.02| First writing  
