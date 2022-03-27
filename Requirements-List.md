@@ -1,3 +1,23 @@
+## 1.Document Update Log
+
+| Date |Content | Changed by |
+| --- | --- |--- |
+|01.03| Document template is created  | Anil Kilickaplan | 
+|20.02| First writing  | Team 3 Member | 
+
+
+## Introduction
+
+ This document will provide the software requirement specifications with Functional Requirements and Non-Functional Requirements. 
+The design details will be given in further dates. 
+
+
+## Assumptions
+**A.1.** The project will be developed for web browsers. Mobile and tablets will be excluded.\
+**A.2** There will be no chat feature.\
+
+
+
 ### 1. Follow / Unfollow Feature
 
  1.1  Users should be able to follow and unfollow each other so that they can track activities of users they want.   
