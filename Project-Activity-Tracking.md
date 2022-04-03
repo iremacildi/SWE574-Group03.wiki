@@ -11,6 +11,10 @@ Activity types (AT): Research(R), Analysis(A), Documentation(D), Implementation(
 |28.03 | -  | - | - | - | - | - |Development and testing|
 |04.04 | -  | - | - | - | - | - |Development and testing|
 |11.04 | -  | - | - | - | - | - |MVP - 1 Presentation|
+|18.04 | -  | - | - | - | - | - ||
+|25.04 | -  | - | - | - | - | - ||
+|02.05 | -  | - | - | - | - | - |🍬🍬 Holiday|
+|09.04 | -  | - | - | - | - | - |Day: TBD MVP - 2 Presentation will be on this week|
 
 
 ## Anıl
