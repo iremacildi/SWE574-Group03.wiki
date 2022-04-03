@@ -38,3 +38,18 @@ Done
 * [ ] Arcan: T9.1 / T9.2 
 * [ ] Anıl: Design docs (diagrams), Follower List
  
+
+
+## 3 April 2022 🚩
+
+Done
+* [ ] Ugur: Design docs (diagrams), Mockups
+* [ ] Irem: Follow/unfollow
+* [ ] Irem: Activity Stream
+
+### To Do for 27 March:
+* [ ] Ugur: Design docs (diagrams), Mockups
+* [ ] Rengin: Wiki 
+* [ ] Irem: Activity Stream
+* [ ] Arcan: T9.1 / T9.2 
+* [ ] Anıl: Follower List
