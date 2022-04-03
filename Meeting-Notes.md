@@ -43,9 +43,9 @@ Done
 ## 3 April 2022 🚩
 
 ### Done
-* [ ] Ugur: Design docs (diagrams), Mockups
-* [ ] Irem: Follow/unfollow
-* [ ] Irem: Activity Stream
+* [X] Ugur: Design docs (diagrams), Mockups
+* [X] Irem: Follow/unfollow
+* [X] Irem: Activity Stream
 
 ### To Do for 27 March:
 * [ ] Ugur: Design docs (diagrams), Mockups
