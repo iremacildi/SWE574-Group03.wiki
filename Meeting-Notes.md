@@ -42,14 +42,14 @@ Done
 
 ## 3 April 2022 🚩
 
-Done
+### Done
 * [ ] Ugur: Design docs (diagrams), Mockups
 * [ ] Irem: Follow/unfollow
 * [ ] Irem: Activity Stream
 
 ### To Do for 27 March:
 * [ ] Ugur: Design docs (diagrams), Mockups
-* [ ] Rengin: Wiki 
+* [ ] Rengin: Wiki, Sequence
 * [ ] Irem: Activity Stream
 * [ ] Arcan: T9.1 / T9.2 
-* [ ] Anıl: Follower List
+* [ ] Anıl: Follower List, Project plan
