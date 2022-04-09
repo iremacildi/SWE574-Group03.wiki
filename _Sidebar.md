@@ -15,3 +15,4 @@
 [[Class Diagram]]  
 [[Sequence Diagram]]  
 [[Architecture]]  
+[[Uses Cases for Personas]]  
