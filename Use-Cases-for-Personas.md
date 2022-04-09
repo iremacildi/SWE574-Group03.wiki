@@ -35,17 +35,14 @@ Chris has a high technical and practical knowledge on technology usage. He also 
 
 ***
 ![](https://picsum.photos/id/836/326/217) ![](https://picsum.photos/id/334/326/217) 
-## Celine & Kaan
+## Celine
 
-* Celine 34, Kaan 22 years old
-* Celine is a thriftshop owner in Toronto and plays guitar in a jazz band professionaly.
-* Kaan lives in Montréal, studies chemical engineering in McGill University and plays guitar since he is 5. He met Celine last month in a Montreal jam session. Kaan sent her some of his records and Celine admired them.
-* They had an agreement on making a music together and share some basic techniques with bunch of students.
-* They would like to share the same event. 
+* Celine is a thrift shop owner in Toronto and plays guitar in a jazz band professional.
+* Celine is also an Instagram influencer with 100k followers and she is active in music communities.
+The community had an agreement on making a music together and share some basic techniques with bunch of students.
+* They would like to share the event on Eventify but they wanted to be sure that the community will be aware of Celine's activities on the web page.
 
 **Actions**
-1. Kaan creates the event
-2. He adds Celine as admin in the page.
-3. Celine has the same permissions as Kaan now.
-4. They can both approve or reject the requests, posts etc. 
-
+1. Celine starts following a young bass player with good potential,
+2. Celine make comments on events and services she has taken.
+3. Community checks that they can display Celine's activity on their individual feed.
