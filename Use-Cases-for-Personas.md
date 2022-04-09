@@ -22,11 +22,13 @@
 * Chris takes photos with his old Leica and shares them on Instagram where he has 10K followers.
 
 Chris has a high technical and practical knowledge on technology usage. He also need more cash money to hit the road more often. 
-* He would like to present his photo works on his own photo events which will require a posting feature and uploading visual media. 
+* He would like to present his photo works on his own photo events which will require a posting feature and uploading visual media. Also, he updates the event detail due to his detail oriented personality.
 
 **Actions**
 1. Chris creates the offer
 2. He uploads the media into event description page.
+3. Before he updates the event, he also update the description with minor details.
+4. He asked some of the followers of his, whether they've seen the update in their feed.
 
 
 
