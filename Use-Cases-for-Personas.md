@@ -1,15 +1,17 @@
 ![](https://picsum.photos/id/1082/450/250)
 ## Maria
-* She is a 70 years old piano master teacher from Berlin. 
-* She lived in Moscow for her university degree at Moscow Tchaikovsky Conservatory between 1969 - 1974. 
-* She can speak German, English and Russian.
+* She is a 50 years old piano master teacher from Berlin. 
+* She lived in Sydney between 1989 - 1999. 
+* She can speak English and German.
 * She loves sharing her knowledge with people, especially refugees who hadn't any chance to get a musical education.
 
 **Actions**
-1. Maria creates the offer
+1. Maria creates the service
 2. She check the list of attendee requests
 3. Checks the names and approves the users.
-4. After the capacity is full, noone can send requests.
+4. After the capacity is full, no-one can send requests.
+5. She wanted to postpone the service one week later due to her vacation plan update.
+6. She postpones it 4 hours before the event.
 
 ***
 
