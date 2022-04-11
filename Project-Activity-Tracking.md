@@ -79,10 +79,10 @@ Activity types (AT): Research(R), Analysis(A), Documentation(D), Implementation(
 |28.02 | -  | - | - | - | - | - |Repo import, repo configurations|
 |07.03 | -  | 2 | - | - | - | - |Requirement Analysis|
 |14.03 | -  | - |4| - | - | - |Adding Requirements on Wiki|
-|21.03 | -  | - | - | - | - | - |Development started|
+|21.03 | -  | - | - | 4 | - | - |Development started|
 |28.03 | -  | - | - | - | - | - |Development and testing|
 |04.04 | -  | - | - | - | - | - |Development and testing|
-|11.04 | -  | - | - | - | - | - |MVP - 1 Presentation|
+|11.04 | -  | - | 8 | - | - | - |MVP - 1 Presentation|
 |18.04 | -  | - | - | - | - | - ||
 |25.04 | -  | - | - | - | - | - ||
 |02.05 | -  | - | - | - | - | - |🍬🍬 Holiday|
