@@ -13,7 +13,7 @@ Activity types (AT): Research&Meeting(R), Analysis(A), Documentation(D), Impleme
 |11.04 | -  | - | - | - | - | - |MVP - 1 Presentation|
 |18.04 | -  | - | - | - | - | - ||
 |25.04 | -  | - | - | - | - | - ||
-|02.05 | -  | - | - | - | - | - |🍬🍬 Holiday|
+|02.05 | -  | - | - | - | - | - |🍬🍬 Spring Break|
 |09.05 | -  | - | - | - | - | - |Day: TBD MVP - 2 Presentation will be on this week|
 |16.05 | -  | - | - | - | - | - ||
 |23.05 | -  | - | - | - | - | - |Day: TBD Final product Presentation will be on this week|
