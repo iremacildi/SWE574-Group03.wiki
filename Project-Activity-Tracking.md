@@ -59,12 +59,12 @@ Activity types (AT): Research&Meeting(R), Analysis(A), Documentation(D), Impleme
 | Date | R | A | D | I | T | BF |Activity Content|
 | --- | --- |--- |--- |--- |--- | --- | --- |
 |28.02 | -  | - | - | - | - | - |Repo import, repo configurations|
-|07.03 | -  | 4 | - | - | - | - |Requirement analysis, Github issues|
-|14.03 | -  | - | - | - | - | - |Project management, Milestone and Dates are determined by the team|
-|21.03 | -  | - | - | - | - | - |Development started|
-|28.03 | -  | - | - | - | - | - |Development and testing|
-|04.04 | -  | - | - | - | - | - |Development and testing|
-|11.04 | -  | - | - | - | - | - |MVP - 1 Presentation|
+|07.03 | 4  | - | - | - | - | - |Requirement analysis, Github issues|
+|14.03 | 6  | - | - | - | - | - |Project management, Milestone and Dates are determined by the team|
+|21.03 | 6  | - | - | 8 | - | - |Development started|
+|28.03 | 3  | - | - | 8 | - | - |Development and testing|
+|04.04 | 6  | - | - | 6 | - | - |Development and testing|
+|11.04 | 10  | - | 6 | 3 | - | - |MVP - 1 Presentation|
 |18.04 | -  | - | - | - | - | - ||
 |25.04 | -  | - | - | - | - | - ||
 |02.05 | -  | - | - | - | - | - |🍬🍬 Holiday|
