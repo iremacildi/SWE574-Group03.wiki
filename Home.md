@@ -32,6 +32,10 @@ Second phase of the project takes project to a more complex level with some adva
 * Admin Page (with significant authority to control and track the system)  
 * Search (elastic search)  
 
+
+***
+
+
 ### Project Team :fire:
 
 * Anil KILICKAPLAN
