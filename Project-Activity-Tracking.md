@@ -64,7 +64,7 @@ Activity types (AT): Research&Meeting(R), Analysis(A), Documentation(D), Impleme
 |21.03 | 6  | - | - | 8 | - | - |Development started|
 |28.03 | 3  | - | - | 8 | - | - |Development and testing|
 |04.04 | 6  | - | - | 6 | - | - |Development and testing|
-|11.04 | 10  | - | 6 | 3 | - | - |MVP - 1 Presentation|
+|11.04 | 10  | - | 5 | 3 | - | - |MVP - 1 Presentation|
 |18.04 | -  | - | - | - | - | - ||
 |25.04 | -  | - | - | - | - | - ||
 |02.05 | -  | - | - | - | - | - |🍬🍬 Holiday|
