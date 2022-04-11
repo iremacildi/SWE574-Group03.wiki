@@ -9,6 +9,8 @@
 * Credits: Credit is the sole metric to checkout while applying any offer. Users will have 6 credits after sign up.
 * Service: Services are created by the user who will be the service owner. Service requires an approval mechanism. To create an event, user must have enough credits.
 * Event: Events  are created by the user who will be the service owner. Service does not require an approval mechanism. If there is capacity in the event, it works with First come first serve base.
+* User: Person who using the system with/without logs in the system. Most of the features requires login to the system.
+
 
 ## Introduction
 
