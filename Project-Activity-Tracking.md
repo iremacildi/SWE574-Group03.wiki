@@ -96,10 +96,10 @@ Activity types (AT): Research&Meeting(R), Analysis(A), Documentation(D), Impleme
 | Date | R | A | D | I | T | BF |Activity Content|
 | --- | --- |--- |--- |--- |--- | --- | --- |
 |28.02 | -  | - | - | - | - | - |Repo import, repo configurations|
-|07.03 | 2  | 2 | - | - | - | - |Requirement Analysis|
+|07.03 | 4  | 2 | - | - | - | - |Requirement Analysis|
 |14.03 | -  | 4 | - | - | - | - |Diagrams|
-|21.03 | -  | - | - | - | - | - |Development started|
-|28.03 | -  | 2 | 2 | - | - | - |Development and testing|
+|21.03 | 3  | 3 | 1 | - | - | - |Development started|
+|28.03 | -  | 4 | 4 | - | - | - |Development and testing|
 |04.04 | -  | 4 | 2 | - | - | - |Development and testing|
 |11.04 | -  | - | - | - | - | - |MVP - 1 Presentation|
 |18.04 | -  | - | - | - | - | - ||
