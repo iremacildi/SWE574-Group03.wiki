@@ -47,7 +47,7 @@ Done
 * [X] Irem: Follow/unfollow
 * [X] Irem: Activity Stream
 
-### To Do for 27 March:
+### To Do for 8-10 April:
 * [ ] Ugur: Design docs (diagrams), Mockups
 * [ ] Rengin: Wiki, Sequence
 * [ ] Irem: Activity Stream
