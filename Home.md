@@ -1,6 +1,6 @@
 Welcome to the SWE574-Group03 wiki!
 
-### Project Description
+### Project Description :page_with_curl:
 
 Eventify is a platform that users can share their knowledge and skills without taken any money. There are two types of important feature in the system. On is called service which defines an activity that a user organizes another user a meeting and share knowledge and skills. Other one is called event which mean a group gathering on specific topic with people who knows each other or not. Money is not using in the system, beside money system defines a credit point for each user when they register into a system. If they take a service from another user and after that service is finished and both user and service giver approved on services happened system decrease a credit point (number of credit points showing on the service description) from services taker and increase the same amount of credits to services giver. Events has no credit points it’s a credit free feature in the system. 
 
@@ -32,7 +32,7 @@ Second phase of the project takes project to a more complex level with some adva
 * Admin Page (with significant authority to control and track the system)  
 * Search (elastic search)  
 
-### Project Team 
+### Project Team :fire:
 
 * Anil KILICKAPLAN
 * Arcan AKCATEPE
