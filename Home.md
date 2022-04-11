@@ -23,6 +23,10 @@ Implemented stages are divided into two tasks main features of the project have 
 * Landing Page  
 * Search  
 
+
+***
+
+
 Second phase of the project takes project to a more complex level with some advanced implementations. At the second phase of the project several features are planning to implement. And these are: 
 
 * Follow/Unfollow   
