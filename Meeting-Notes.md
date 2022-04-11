@@ -53,3 +53,17 @@ Done
 * [ ] Irem: Activity Stream
 * [ ] Arcan: T9.1 / T9.2 
 * [ ] Anıl: Follower List, Project plan
+
+
+## 8-10 April 2022 🚩
+
+### Done
+* [X] Ugur: Design docs (diagrams), Mockups
+* [X] Rengin: Wiki, Sequence
+* [X] Irem: Activity Stream
+* [X] Arcan: T9.1 / T9.2 
+* [X] Anıl: Follower List, Project plan
+
+### To Do for 27 March:
+* [ ] Milestone 1 Presentation
+
