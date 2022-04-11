@@ -1,6 +1,6 @@
 ## Activity tracking table
 
-Activity types (AT): Research(R), Analysis(A), Documentation(D), Implementation(I), Test(T), Bug Fix(BF)
+Activity types (AT): Research&Meeting(R), Analysis(A), Documentation(D), Implementation(I), Test(T), Bug Fix(BF)
 ## TEAM
 | Date | R | A | D | I | T | BF |Activity Content|
 | --- | --- |--- |--- |--- |--- | --- | --- |
