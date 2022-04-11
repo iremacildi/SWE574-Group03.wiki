@@ -43,7 +43,7 @@ Second phase of the project takes project to a more complex level with some adva
 ### Project Team :fire:
 
 * Anil KILICKAPLAN
-* Arcan AKCATEPE
+* Arcan AKTEPE
 * Irem ACILDI DEMIR
 * Rengin EKER
 * Ugur DUZ
