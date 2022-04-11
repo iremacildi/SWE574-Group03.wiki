@@ -26,7 +26,7 @@ Activity types (AT): Research&Meeting(R), Analysis(A), Documentation(D), Impleme
 |07.03 | 2  | 4 | - | - | - | - |Requirement Analysis and documentation, Github issues|
 |14.03 | 3  | 5 | - | 3 | - | - |Project management, Milestone and Dates are determined by the team|
 |21.03 | 1  | - | 2 | - | - | - |Development started|
-|28.03 | -  | 2 | 3 | 2 | - | - |Development and testing|
+|28.03 | 4  | 2 | 3 | 2 | - | - |Development and testing|
 |04.04 | -  | - | 3 | 4 | - | - |Development and testing|
 |11.04 | -  | - | - | - | - | - |MVP - 1 Presentation|
 |18.04 | -  | - | - | - | - | - ||
