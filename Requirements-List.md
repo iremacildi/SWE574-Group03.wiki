@@ -4,7 +4,10 @@
 | --- | --- |
 |01.03| Document template is created  
 |20.02| First writing  
-
+## Glossary
+* Credits: Credit is the sole metric to checkout while applying any offer. Users will have 6 credits after sign up.
+* Service: Services are created by the user who will be the service owner. Service requires an approval mechanism. To create an event, user must have enough credits.
+* Event: Events  are created by the user who will be the service owner. Service does not require an approval mechanism.
 
 ## Introduction
 
