@@ -67,3 +67,15 @@ Done
 ### To Do for 27 March:
 * [ ] Milestone 1 Presentation
 
+
+## 18 April 2022 🚩
+
+### Done
+* [X] Milestone 1 Presentation
+* [X] Milestone 2 Task Allocations 
+
+
+### To Do for 25 March:
+* [ ] Milestone 2 Task Researches
+
+
