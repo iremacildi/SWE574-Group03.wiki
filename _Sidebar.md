@@ -2,16 +2,16 @@
 ## ⭐️ [[Home]]   
  
 ## 🤼‍♂️ Project Management 
-[[Project Schedule]]  
-[[Project Activity Tracking]]  
-[[Meeting Notes]] 
+⏱[[Project Schedule]]  
+🛤[[Project Activity Tracking]]  
+📝[[Meeting Notes]] 
 
 ## :collision: Requirements  
-[[Requirements List]]  
+🗒[[Requirements List]]  
 
 ## 🖌 Design
-[[Mockups]]  
-[[Use Case Diagram]]  
-[[Class Diagram]]  
-[[Sequence Diagrams]]  
-[[Use Cases for Personas]]  
+✍️[[Mockups]]  
+⬔[[Use Case Diagram]]  
+◪[[Class Diagram]]  
+◩[[Sequence Diagrams]]  
+𖣠[[Use Cases for Personas]]  
