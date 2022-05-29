@@ -12,4 +12,4 @@
 
 ## Project plan - Final version
 
-<img width="1291" alt="image" src="https://user-images.githubusercontent.com/70136838/170855518-018ccf03-614b-47cf-b434-3174411f47f7.png">
+<img width="1302" alt="image" src="https://user-images.githubusercontent.com/70136838/170855643-9bbca316-c2b9-48c7-9135-6f7ba73eb85a.png">
