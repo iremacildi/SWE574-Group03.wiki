@@ -29,12 +29,12 @@ Implemented stages are divided into two tasks main features of the project have 
 
 Second phase of the project takes project to a more complex level with some advanced implementations. At the second phase of the project several features are planning to implement. And these are: 
 
-* Follow/Unfollow   
+* Follow/Unfollow users   
 * Feed  
 * Application Deadline  
-* Notification  
-* Admin Page (with significant authority to control and track the system)  
-* Search (elastic search)  
+* Notifications
+* Admin Page (with significant authority to control, track and promote)  
+* Search (Wiki integrated)  
 
 
 ***
