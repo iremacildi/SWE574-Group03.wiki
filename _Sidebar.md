@@ -14,4 +14,6 @@
 ⬔ [[Use Case Diagram]]  
 ◪ [[Class Diagram]]  
 ◩ [[Sequence Diagrams]]  
-𖣠 [[Use Cases for Personas]]  
+𖣠 [[Use Cases for Personas]] 
+
+## Final Deliverables 
